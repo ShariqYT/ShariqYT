@@ -45,6 +45,29 @@
 - 📫 Email: **[shariqmohd737@gmail.com](mailto:shariqmohd737@gmail.com)**
 - 🌐 Portfolio: **[shariqmohammad.vercel.app](https://shariqmohammad.vercel.app)**
 
+---
+
+## 📦 Projects & Repositories
+
+<div align="center">
+
+  <img src="https://img.shields.io/badge/GitHub_Repositories-41-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="41 GitHub Repositories" />
+
+  <p>
+    <strong>Building, experimenting, and shipping real-world software solutions.</strong>
+  </p>
+
+</div>
+
+- 📚 Maintaining **41 GitHub repositories** containing a variety of web applications, full-stack projects, and development work.
+- 🔒 Some repositories are **private for security and confidentiality reasons**, as they contain production-grade, industry-level web applications and implementation details that are not intended for public access.
+- 🌐 Public repositories showcase selected projects, technical skills, coding practices, and development experience.
+- 🏗️ Focused on building practical, scalable, maintainable, and production-ready software solutions.
+
+**Not everything I build is public, but every project contributes to my growth as a developer.**
+
+---
+
 ## 🛠️ Tech Stack
 
 ### Frontend Development
